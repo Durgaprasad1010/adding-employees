@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adding Employees</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>New Employees</h2>
+
+      <form id="employeeForm">
+        <div class="input-group">
+          <div>
+            <label for="name">Enter Name</label>
+            <input type="text" id="name" placeholder="Enter Name" />
+          </div>
+          <div>
+            <label for="profession">Enter Profession</label>
+            <input type="text" id="profession" placeholder="Enter Profession" />
+          </div>
+          <div>
+            <label for="age">Enter Age</label>
+            <input type="number" id="age" placeholder="Enter Age" />
+          </div>
+        </div>
+        <button type="submit" id="addBtn">Add User</button>
+      </form>
+
+      <p id="message"></p>
+
+      <h3>Added Employees</h3>
+      <p id="emptyMessage">You have 0 Employees.</p>
+      <div id="employeeList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
